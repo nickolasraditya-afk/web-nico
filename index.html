@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MotoNic - Luxury Motorcycle Hub</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="sidebar">
+        <div class="logo">
+            <img src="hdbos.jpg" alt="MotoNic Logo">
+            <h2>MotoNic</h2>
+        </div>
+        <ul>
+            <li onclick="showPage('dashboard')">Dashboard</li>
+            <li onclick="showPage('member')">Daftar Member</li>
+            <li onclick="showPage('katalog')">Katalog</li>
+            <li onclick="showPage('wishlist')">Wishlist</li>
+            <li onclick="showPage('pesanan')">Pesanan Saya</li>
+            <li onclick="showPage('kontak')">Kontak</li>
+        </ul>
+    </div>
+
+    <div class="content">
+
+       
+        <section id="dashboard" class="page active">
+            <div class="hero">
+                <h1>Selamat Datang di MotoNic</h1>
+                <p>Pusat motor premium, super sport, dan kolektor.</p>
+                <button class="btn-primary" onclick="showPage('katalog')">Jelajahi Katalog</button>
+            </div>
+
+            <h2 class="section-title">Motor Favorit Minggu Ini</h2>
+            <div class="grid">
+                <div class="card">
+                    <img src="var.jpg"> 
+                    <h3>Vario 125</h3>
+                    <p>Kecepatan & gaya dalam satu paket.</p>
+                </div>
+
+                <div class="card">
+                    <img src="rox.png">
+                    <h3>Aerox Alpha</h3>
+                    <p>Performa agresif dan teknologi modern.</p>
+                </div>
+
+                <div class="card">
+                    <img src="bit.png">
+                    <h3>Beat</h3>
+                    <p>Supercharged beast untuk para legenda.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MEMBER -->
+        <section id="member" class="page">
+            <h1 class="section-title">Daftar Member</h1>
+            <img class="header-img" src="hddd.jpg">
+
+            <table class="member-table">
+                <tr><th>Nama</th><th>Tipe Member</th><th>Bergabung</th></tr>
+                <tr><td>Nickolas</td><td>Premium</td><td>2023</td></tr>
+                <tr><td>Raditya</td><td>Gold</td><td>2024</td></tr>
+                <tr><td>Pradana</td><td>VIP</td><td>2022</td></tr>
+            </table>
+        </section>
+
+        
+        <section id="katalog" class="page">
+            <h1 class="section-title">Katalog Motor Premium</h1>
+
+            <div class="grid">
+                <div class="card">
+                    <img src="harley.png">
+                    <h3>Harley Davidson Iron 883</h3>
+                    <p>Rp 435.000.000</p>
+                </div>
+
+                <div class="card">
+                    <img src="mt.jpeg">
+                    <h3>Yamaha MT-09</h3>
+                    <p>Rp 290.000.000</p>
+                </div>
+
+                <div class="card">
+                    <img src="gold.png">
+                    <h3>Honda Goldwing</h3>
+                    <p>Rp 1.050.000.000</p>
+                </div>
+
+               
+                 <div class="card">
+                    <img src="cbr.png">
+                    <h3>Cbr 150</h3>
+                    <p>Rp 435.000.000</p>
+                </div>
+
+                <div class="card">
+                    <img src="cb.png">
+                    <h3>Cb 150r</h3>.
+                    <p>Rp 290.000.000</p>
+                </div>
+
+                <div class="card">
+                    <img src="nmac.jpeg">
+                    <h3>Nmax Turbo</h3>
+                    <p>Rp 1.050.000.000</p>
+                </div>
+            </div>
+        </section>
+
+        
+       
+
+        <!-- WISHLIST -->
+        <section id="wishlist" class="page">
+            <h1 class="section-title">Wishlist Anda</h1>
+            <img class="header-img" src="hdd.jpeg">
+
+            <p class="info">Tambahkan motor favorit Anda ke wishlist untuk memudahkan pencarian di kemudian hari.</p>
+        </section>
+
+        <!-- PESANAN -->
+        <section id="pesanan" class="page">
+            <h1 class="section-title">Pesanan Saya</h1>
+            <img class="header-img" src="harli,jpg.jpg">
+            <p class="info">Belum ada pesanan. Mulai jelajahi katalog sekarang!</p>
+        </section>
+
+        <!-- KONTAK -->
+        <section id="kontak" class="page">
+            <h1 class="section-title">Kontak MotoNic</h1>
+            <img class="header-img" src="moto.jpg">
+
+            <div class="contact-box">
+                <h2>Hubungi Kami</h2>
+                <p>Email: motonic@support.com</p>
+                <p>WhatsApp: 0812-3456-7890</p>
+                <p>Alamat: Jakarta Pusat, Indonesia</p>
+            </div>
+        </section>
+
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
